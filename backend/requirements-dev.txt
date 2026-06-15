@@ -1,0 +1,5 @@
+# Dependencias solo de desarrollo / pruebas (no de runtime).
+# Instalar junto con requirements.txt:
+#   .\venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt
+-r requirements.txt
+pytest>=8,<9
